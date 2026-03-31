@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+		/>
+
+		<title>reveal.js</title>
+
+		<link rel="stylesheet" href="dist/reset.css" />
+		<link rel="stylesheet" href="dist/reveal.css" />
+		<link rel="stylesheet" href="dist/theme/custom.css" />
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="dist/plugin/highlight/monokai.css" />
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				
+				<!-- Slide 1 - Capa -->
+				<section>
+				<div class="cabecalho">
+					<h4 id="titulo-capa" class="titulo-secao">Capa</h4>
+				</div>
+
+				<div class="corpo capa-corpo">
+					<img src="ppgeco_ufes.png" alt="PPGEco" class="ppgeco">
+
+					<p class="titulo">
+					Impactos do Tamanho da Legislatura <br>
+					sobre o Resultado Fiscal <br>
+					dos Municípios Brasileiros
+					</p>
+
+					<p class="autoria">
+					Maria Amélia Santiago Ataide <br>
+					<span class="orientacao">
+						Orientadora: Profª. Drª. Ana Carolina Giuberti <br>
+						Coorientador: Prof. Dr. Henrique Hott
+					</span>
+					</p>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">1/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 2 - Motivação -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Motivação</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-figura-maior">
+
+					<div class="coluna-texto">
+						<ul>
+						<li>O equilíbrio fiscal é central para a sustentabilidade das contas públicas</li>
+						<li>Os municípios operam próximos do equilíbrio, mas há deterioração recente</li>
+						<li>Em 2024, mais de 50% dos municípios registraram déficit</li>
+						</ul>
+					</div>
+
+					<div class="coluna-figura">
+						<p class="titulo-figura">Figura 1A — Resultado primário em 2024</p>
+						<img src="mapa_rp_slide.png" alt="Mapa do resultado primário dos municípios em 2024">
+						<p class="legenda">Fonte: Siconfi/STN</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">2/18</p>
+				</div>
+				</section>
+
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Motivação</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-figura-maior">
+
+					<div class="coluna-texto">
+						<ul>
+						<li>A fragmentação política varia significativamente entre municípios</li>
+						<li>O NEP evidencia essa heterogeneidade nas Câmaras Municipais</li>
+						<li>Isso levanta a hipótese de que instituições políticas afetam o resultado fiscal</li>
+						</ul>
+					</div>
+
+					<div class="coluna-figura">
+						<p class="titulo-figura">Figura 1B — Número de Partidos Efetivos (NEP) em 2024</p>
+						<img src="mapa_nep_slide.png" alt="Mapa do número de partidos efetivos dos municípios em 2024">
+						<p class="legenda">Fonte: TSE</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">3/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 3 - Pergunta de pesquisa -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Pergunta de pesquisa</h4>
+				</div>
+
+				<div class="corpo centro-vertical">
+					<div class="bloco-texto">
+					<p class="pergunta-destaque">
+						Qual o efeito causal do tamanho da legislatura sobre o resultado fiscal dos municípios brasileiros?
+					</p>
+
+					<ul>
+						<li>Mais vereadores melhoram ou pioram a disciplina fiscal?</li>
+						<li>Por quais canais: receita e/ou despesa?</li>
+					</ul>
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">4/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 4 - Literatura e hipótese teórica -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Literatura</h4>
+				</div>
+
+				<div class="corpo">
+					<ul>
+					<li>Fragmentação política é associada a piores resultados fiscais</li>
+					<li>Um mecanismo central é o <span class="italico">common pool problem</span></li>
+					<li>A evidência empírica é inconclusiva, especialmente para o Brasil</li>
+					<!--<li>Hipótese: mais vereadores podem ampliar a fragmentação e afetar receitas, despesas e resultado fiscal</li> -->
+					</ul>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">5/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 5 - Estrutura financeira -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Estrutura financeira dos municípios brasileiros</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-figura-maior">
+
+					<div class="coluna-texto">
+						<ul>
+						<li>Municípios têm autonomia política, administrativa e financeira</li>
+						<li>O orçamento é proposto pelo Executivo e aprovado pela Câmara</li>
+						<li>ISS e IPTU são as principais receitas próprias</li>
+						<li>Transferências intergovernamentais seguem centrais no financiamento local</li>
+						</ul>
+					</div>
+
+					<div class="coluna-figura">
+						<p class="titulo-figura">
+						Figura 2 — Composição da receita agregada dos municípios brasileiros em 2023
+						</p>
+						<img src="grafico_receitas_slides.png" alt="Figura 2 - Composição da receita agregada dos municípios brasileiros em 2023">
+						<p class="legenda">Fonte: Siconfi/STN</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">6/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 6 - Estrutura política -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Estrutura política dos municípios brasileiros</h4>
+				</div>
+
+				<div class="corpo">
+					<ul>
+					<li>O número de vereadores varia com a população do município</li>
+					<li>A Resolução nº 21.702/2004 criou faixas com efeito determinístico</li>
+					<li>A EC nº 58/2009 ampliou as faixas e definiu limites máximos</li>
+					<li>Esses cutoffs geram variação exógena para identificação causal</li>
+					</ul>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">7/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 7 - Hipótese causal -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Hipótese causal</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-hipotese-colunas">
+
+					<div class="coluna-texto coluna-hipotese">
+						<p class="hipotese hipotese-esquerda">
+						<span class="negrito">Hipótese 1:</span><br>Aumento de vagas → maior fragmentação → pior resultado fiscal<br>
+(canal esperado: ↑ gasto e ↓ arrecadação)
+						</p>
+					</div>
+
+					<div class="coluna-figura coluna-hipotese-figura">
+						<p class="titulo-figura">Figura 3 — Cadeia causal</p>
+						<img src="Cadeia Causal RDD.svg" alt="Figura 3 — Cadeia causal">
+						<p class="legenda">Fonte: Elaboração própria.</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">8/18</p>
+				</div>
+				</section>
+
+								<!-- Slide 8 - Estratégia empírica -->
+				<!-- Slide 8 - Estratégia empírica -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Estratégia empírica</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-estrategia">
+					<div class="coluna-texto">
+						<ul>
+						<li>Uso de regressão descontínua (RDD)</li>
+						<li>Comparação entre municípios próximos ao <span class="italico">cutoff</span> populacional</li>
+						<li>
+							Dois desenhos:
+							<ul>
+							<li>RDD <span class="italico">sharp</span> — regra determinística</li>
+							<li>RDD <span class="italico">fuzzy</span> — adesão imperfeita à regra</li>
+							</ul>
+						</li>
+						</ul>
+					</div>
+
+					<div class="coluna-figura">
+						<p class="titulo-figura">Figura 4 — Tamanho da legislatura</p>
+						<img src="painel_vagas_slide.png" alt="Tamanho da legislatura sob a Resolução nº 21.702/2004 e a EC nº 58/2009">
+						<p class="legenda">
+						Nota: Relação entre população municipal e número de vagas, com destaque para os <span class="italico">cutoffs</span> populacionais.
+						</p>
+					</div>
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">9/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 9 - Dados e variáveis -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Dados e variáveis dependentes</h4>
+				</div>
+
+				<div class="corpo">
+					<ul>
+					<li>Finanças públicas: Siconfi/STN</li>
+					<li>Dados eleitorais: TSE</li>
+					<li>Dados demográficos: IBGE e DATASUS</li>
+					<li>Unidade de análise: mandato</li>
+					<li>Desfecho principal: resultado primário / PIB</li>
+					<li>Demais variáveis: receitas, despesas, ISS, IPTU, pessoal e investimentos</li>
+					</ul>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">10/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 9 - Especificação econométrica -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Especificação econométrica</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-equacoes-com-lista">
+
+					<div class="coluna-texto coluna-equacoes">
+						<div class="rotulo-equacao">RDD <span class="italico">sharp</span></div>
+						<div class="equacao-linha">
+						\[
+						Y_m = \alpha + \tau T_m + \beta f(P_m - c) + \delta V_m + \varepsilon_m
+						\]
+						</div>
+
+						<div class="rotulo-equacao">RDD <span class="italico">fuzzy</span></div>
+						<div class="equacoes-bloco">
+						<div class="equacao-linha">
+							\[
+							Y_m = \alpha + \tau \hat{T}_m + \beta f(P_m - c) + \delta V_m + \varepsilon_m
+							\]
+						</div>
+
+						<div class="equacao-linha">
+							\[
+							T_m = \alpha_0 + \alpha_1 Z_m + g(P_m - c) + \delta V_m + \nu_m
+							\]
+						</div>
+						</div>
+					</div>
+
+					<div class="coluna-texto coluna-definicoes">
+						<ul class="lista-equacao">
+						<li>\(Y_m\): resultado fiscal</li>
+						<li>\(T_m\): aumento de vagas</li>
+						<li>\(\hat{T}_m\): variação exógena do tratamento</li>
+						<li>\(P_m-c\): distância ao <span class="italico">cutoff</span></li>
+						<li>\(V_m\): <span class="italico">dummies</span> de FPM e subsídios</li>
+						<li>\(\tau\): efeito causal de interesse</li>
+						</ul>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">11/18</p>
+				</div>
+				</section>
+
+
+
+				<!-- Slide 10 - Validação -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Validação do RDD</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas slide-validacao">
+					<div class="coluna-texto">
+						<ul>
+						<li>Sem evidência de manipulação da população no <span class="italico">cutoff</span></li>
+						<li>Covariáveis predominantemente balanceadas</li>
+						<li>Placebos e testes de robustez sustentam a validade do desenho</li>
+						<!--<li>A especificação principal inclui controles para FPM e subsídios dos vereadores</li> -->
+						</ul>
+					</div>
+
+					<div class="coluna-figura">
+						<p class="titulo-figura">Figura 5 — Teste de densidade</p>
+						<img src="mccrary_slide_vertical.png" alt="Teste de densidade nos cutoffs de 47.619 e 15.000 habitantes">
+						<p class="legenda">
+						</p>
+					</div>
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">12/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 11 - Resultados: mecanismo -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Resultados: mecanismo</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas">
+
+					<!-- COLUNA TEXTO -->
+					<div class="coluna-texto">
+						<ul>
+						<li>
+							RDD <span class="italico">sharp</span>:
+							<ul>
+							<li>aumento de vagas eleva a fragmentação (NEP)</li>
+							</ul>
+						</li>
+
+						<li>
+							RDD <span class="italico">fuzzy</span>:
+							<ul>
+							<li>efeito não estatisticamente significativo</li>
+							</ul>
+						</li>
+
+						<li>
+							O mecanismo político aparece com mais clareza no RDD <span class="italico">sharp</span>
+						</li>
+						</ul>
+					</div>
+
+					<!-- COLUNA TABELA -->
+					<div class="coluna-figura">
+						<p class="titulo-figura">
+						Evidência: efeito sobre fragmentação (NEP)
+						</p>
+
+					<table class="tabela-slide">
+						<thead>
+							<tr>
+							<th></th>
+							<th>RDD <span class="italico">sharp</span></th>
+							<th>RDD <span class="italico">fuzzy</span></th>
+							<th>1º estágio</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+							<td>Aumento de vagas → NEP</td>
+							<td class="coef">1,411***</td>
+							<td class="coef">0,767</td>
+							<td class="coef">0,426***</td>
+							</tr>
+
+							<tr class="linha-separadora">
+							<td>N</td>
+							<td>263</td>
+							<td>829</td>
+							<td>829</td>
+							</tr>
+						</tbody>
+					</table>
+
+					<p class="legenda">
+					Níveis de significância: * p&lt;0,10; ** p&lt;0,05; *** p&lt;0,01.
+					</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">13/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 12 - Resultados fiscais agregados -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Resultados fiscais agregados</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas">
+
+					<div class="coluna-texto">
+						<ul>
+						<li>
+							RDD <span class="italico">sharp</span>:
+							<ul>
+							<li>piora do resultado primário</li>
+							<li>queda de receitas primárias</li>
+							<li>queda de despesas primárias</li>
+							</ul>
+						</li>
+
+						<li>
+							RDD <span class="italico">fuzzy</span>:
+							<ul>
+							<li>sem efeito estatisticamente significativo</li>
+							</ul>
+						</li>
+						</ul>
+					</div>
+
+					<div class="coluna-figura">
+						<p class="titulo-figura">
+						Evidência: efeitos fiscais agregados
+						</p>
+
+						<table class="tabela-slide">
+						<thead>
+							<tr>
+							<th></th>
+							<th>RDD <span class="italico">Sharp</span></th>
+							<th>RDD <span class="italico">Fuzzy</span></th>
+							<th>1º estágio</th>
+							</tr>
+						</thead>
+						<tbody>
+						<tr class="linha-separadora">
+							<td>Resultado primário</td>
+							<td class="coef">−0,344*</td>
+							<td>0,133</td>
+							<td class="coef">0,438***</td>
+						</tr>
+
+						<tr>
+							<td>Receitas primárias</td>
+							<td class="coef">−3,950**</td>
+							<td>1,595</td>
+							<td class="coef">0,427***</td>
+						</tr>
+
+						<tr>
+							<td>Despesas primárias</td>
+							<td class="coef">−3,597*</td>
+							<td>1,434</td>
+							<td class="coef">0,427***</td>
+						</tr>
+
+						<tr class="linha-separadora">
+							<td>N</td>
+							<td>309</td>
+							<td>947</td>
+							<td>947</td>
+						</tr>
+						</tbody>
+						</table>
+
+						<p class="legenda">
+						Níveis de significância: * p&lt;0,10; ** p&lt;0,05; *** p&lt;0,01
+						</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">14/18</p>
+				</div>
+				</section>
+
+
+				<!-- Slide 13 - Resultados desagregados -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Resultados desagregados</h4>
+				</div>
+
+				<div class="corpo">
+					<div class="slide-duas-colunas">
+
+					<!-- TEXTO -->
+					<div class="coluna-texto">
+						<ul>
+						<li>
+							RDD <span class="italico">sharp</span>:
+							<ul>
+							<li>queda em receitas correntes</li>
+							<li>sem efeito em ISS e IPTU</li>
+							<li>queda em despesas correntes e pessoal</li>
+							<li>sem efeito em capital e investimento</li>
+							</ul>
+						</li>
+
+						<li>
+							RDD <span class="italico">fuzzy</span>:
+							<ul>
+							<li>sem efeito na maior parte dos desfechos</li>
+							<li>exceção: efeito positivo sobre ISS</li>
+							</ul>
+						</li>
+						</ul>
+					</div>
+
+					<!-- TABELA -->
+					<div class="coluna-figura">
+						<p class="titulo-figura">
+						Evidência: decomposição de receitas e despesas
+						</p>
+
+						<table class="tabela-slide tabela-desagregados">
+						<thead>
+							<tr>
+							<th></th>
+							<th>RDD <span class="italico">Sharp</span></th>
+							<th>RDD <span class="italico">Fuzzy</span></th>
+							<th>1º estágio</th>
+							</tr>
+						</thead>
+						<tbody>
+
+							<!-- RECEITAS -->
+							<tr>
+							<td>Receitas correntes</td>
+							<td class="coef">−3,760**</td>
+							<td>1,550</td>
+							<td class="coef">0,427***</td>
+							</tr>
+							
+							<tr>
+							<td>Receitas de capital</td>
+							<td class="coef">−0,193</td>
+							<td>0,028</td>
+							<td class="coef">0,428***</td>
+							</tr>
+
+							<tr>
+							<td>ISS</td>
+							<td>0,080</td>
+							<td>0,534***</td>
+							<td class="coef">0,434***</td>
+							</tr>
+
+							<tr class="linha-separadora">
+							<td>IPTU</td>
+							<td>0,039</td>
+							<td>-0,106</td>
+							<td class="coef">0,427***</td>
+							</tr>
+
+							<!-- DESPESAS -->
+							<tr>
+							<td>Despesas correntes</td>
+							<td class="coef">−3,124*</td>
+							<td>1,154</td>
+							<td class="coef">0,427***</td>
+							</tr>
+
+							<tr>
+							<td>Pessoal</td>
+							<td class="coef">−1,726*</td>
+							<td>−0,013</td>
+							<td class="coef">0,427***</td>
+							</tr>
+
+							<tr>
+							<td>Despesas de capital</td>
+							<td>−0,396</td>
+							<td>0,188</td>
+							<td class="coef">0,430***</td>
+							</tr>
+
+							<tr>
+							<td>Investimento</td>
+							<td>−0,394</td>
+							<td>0,252</td>
+							<td class="coef">0,432***</td>
+							</tr>
+
+							<!-- N -->
+							<tr class="linha-fechamento" >
+							<td>N</td>
+							<td>309</td>
+							<td>947</td>
+							<td>947</td>
+							</tr>
+
+						</tbody>
+						</table>
+
+						<p class="legenda">
+						Níveis de significância: * p&lt;0,10; ** p&lt;0,05; *** p&lt;0,01
+						</p>
+					</div>
+
+					</div>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">15/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 14 - Discussão -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Discussão</h4>
+				</div>
+
+				  <div class="corpo">
+					<ul>
+					<li>Os resultados são sensíveis à especificação econométrica (<span class="italico">sharp</span> vs. <span class="italico">fuzzy</span>).</li>
+
+					<li>No RDD <span class="italico">sharp</span>, a piora fiscal decorre sobretudo da queda de receitas.</li>
+
+					<li>A redução de despesas contraria o <span class="italico">common pool problem</span>.</li>
+
+					<li>No RDD <span class="italico">fuzzy</span>, os efeitos nulos são compatíveis com <span class="italico">compliance</span> imperfeito.</li>
+					</ul>
+  				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">16/18</p>
+				</div>
+				</section>
+
+				<!-- Slide 15 - Conclusão -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao">Conclusão</h4>
+				</div>
+
+				<div class="corpo">
+					<ul>
+					<li>No RDD <span class="italico">sharp</span>, mais vereadores pioram o resultado primário</li>
+					<li>O canal principal é a queda de receitas, não a expansão do gasto</li>
+					<li>No RDD <span class="italico">fuzzy</span>, os efeitos são majoritariamente nulos, exceto no ISS</li>
+					<li>O desenho institucional importa para o desempenho fiscal municipal</li>
+					</ul>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">17/18</p>
+				</div>
+				</section>
+				<!-- Slide 15 - Encerramento -->
+				<section>
+				<div class="cabecalho">
+					<h4 class="titulo-secao" style="color: #446BA4;">Encerramento</h4>
+				</div>
+
+				<div class="corpo" style="display: flex; align-items: center; justify-content: center; height: 70%;">
+					<h1 style="font-size: 60px; text-align: center;">
+					Obrigada!
+					</h1>
+				</div>
+
+				<div class="rodape">
+					<p class="data">Vitória-ES, 31 de março de 2026</p>
+					<p class="pagina">18/18</p>
+				</div>
+				</section>
+
+			</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="dist/plugin/notes.js"></script>
+		<script src="dist/plugin/markdown.js"></script>
+		<script src="dist/plugin/highlight.js"></script>
+		<script src="dist/plugin/math.js"></script>
+		<script src="node_modules/reveal.js-menu/menu.js"></script>
+
+		<script>
+		Reveal.initialize({
+			hash: true,
+			disableLayout: false,
+			slideNumber: "c/t",
+			controls: false,
+			progress: true,
+			katex: {
+			version: 'latest',
+			delimiters: [
+				{ left: '$$', right: '$$', display: true },
+				{ left: '$',  right: '$',  display: false },
+				{ left: '\\(', right: '\\)', display: false },
+				{ left: '\\[', right: '\\]', display: true },
+				],
+			ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+			},
+			menu: {
+				// opções do menu (todas opcionais)
+				side: 'left',        // 'left' ou 'right'
+				numbers: false,
+				titleSelector: 'h1, h2, h3, h4, h5, h6',
+				useTextContentForMissingTitles: false,
+				hideMissingTitles: false,
+				markers: true,
+				custom: false,
+				themes: false,
+				transitions: false,
+				openButton: true,
+				openSlideNumber: false,
+				keyboard: true,
+				custom: [
+					{
+					title: 'Exportar PDF',
+					icon: '<i class="fa fa-file-pdf"></i>',
+					content: `<div style="padding:20px;color:white">
+						<button onclick="window.open(window.location.pathname+'?print-pdf')" 
+						style="padding:10px 20px;background:#2a76dd;color:white;border:none;
+						border-radius:4px;cursor:pointer;font-size:16px">
+						📄 Abrir modo PDF
+						</button>
+						<p style="margin-top:15px;font-size:13px;opacity:0.7">
+						Na nova aba: Ctrl+P → Salvar como PDF
+						</p>
+					</div>`
+					}
+				]
+			},
+			plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX, RevealMenu],
+		});
+		</script>
+	</body>
+</html>
